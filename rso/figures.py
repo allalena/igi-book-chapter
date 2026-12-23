@@ -17,7 +17,7 @@ LABEL = {
     "topk_value": "Top-k by value", "oot_oracle": "Hindsight optimum",
     "full_library": "Full library",
 }
-STYLE = {  # colour, marker, linestyle: distinguishable in greyscale print
+STYLE = {  # color, marker, linestyle: distinguishable in grayscale print
     "ilp": ("#000000", "o", "-"), "greedy": ("#0072B2", "s", "--"),
     "ga": ("#D55E00", "^", "-."), "sa": ("#009E73", "v", ":"),
     "topk_precision": ("#7F7F7F", "D", "--"), "topk_value": ("#B0B0B0", "x", ":"),
@@ -34,6 +34,13 @@ def _save(fig, p, name):
     fig.savefig(out / f"{name}.pdf")
     plt.close(fig)
     print(f"  wrote {name}")
+
+
+def _legend(fig, ax, ncol):
+    """One legend below the panels, so that it never covers the data."""
+    handles, labels = ax.get_legend_handles_labels()
+    fig.legend(handles, labels, loc="upper center", bbox_to_anchor=(0.5, 0.02), ncol=ncol,
+               fontsize=8, frameon=False)
 
 
 def _mean(df, cols):
@@ -59,7 +66,7 @@ def fig_overlap(p):
     ax[1].hist(off.max(axis=1), bins=20, range=(0, 1), color="#555555", edgecolor="white")
     ax[1].set_xlabel("Highest Jaccard overlap with any other rule")
     ax[1].set_ylabel("Number of rules")
-    ax[1].set_title("(b) Nearest-neighbour overlap per rule", fontsize=9)
+    ax[1].set_title("(b) Nearest-neighbor overlap per rule", fontsize=9)
     fig.tight_layout()
     _save(fig, p, "fig_library_overlap")
 
@@ -86,9 +93,9 @@ def fig_frontier(p):
     ax[0].set_ylabel("Fraud value captured (%)")
     note = (f"Full library: {100 * full.sel_review_rate:.1f}% reviewed, "
             f"{100 * full.sel_capture_value:.1f}% captured")
-    ax[0].text(0.98, 0.03, note, transform=ax[0].transAxes, ha="right", fontsize=7)
-    ax[1].legend(fontsize=7, frameon=False, loc="lower right")
+    ax[0].text(0.98, 0.03, note, transform=ax[0].transAxes, ha="right", fontsize=8)
     fig.tight_layout()
+    _legend(fig, ax[1], 4)
     _save(fig, p, "fig_frontier")
 
 
@@ -112,8 +119,8 @@ def fig_oot(p):
     ax[2].set_title("(c) Rules selected", fontsize=9)
     for a in ax:
         a.set_xlabel("Review budget (%)")
-    ax[2].legend(fontsize=6.5, frameon=False)
     fig.tight_layout()
+    _legend(fig, ax[0], 5)
     _save(fig, p, "fig_out_of_time")
 
 
@@ -139,8 +146,8 @@ def fig_scaling(p):
     ax[1].set_yscale("log")
     ax[1].set_ylabel("Run time (seconds)")
     ax[1].set_title("(b) Run time", fontsize=9)
-    ax[0].legend(fontsize=7, frameon=False)
     fig.tight_layout()
+    _legend(fig, ax[0], 5)
     _save(fig, p, "fig_scaling")
 
 
@@ -159,8 +166,8 @@ def fig_stability(p):
     for a in ax:
         a.set_xlabel("Review budget (%)")
         a.set_ylim(0, 1.02)
-    ax[1].legend(fontsize=7, frameon=False)
     fig.tight_layout()
+    _legend(fig, ax[1], 3)
     _save(fig, p, "fig_stability")
 
 
@@ -181,7 +188,7 @@ def fig_sequencing(p):
                 ms=4, lw=1.1, label=lab, color=str(0.15 * k))
     ax.set_xlabel("Review budget (%)")
     ax.set_ylabel("Evaluation cost saved vs.\nevaluating every rule (%)")
-    ax.legend(fontsize=7, frameon=False)
+    ax.legend(fontsize=8, frameon=False)
     fig.tight_layout()
     _save(fig, p, "fig_sequencing")
 

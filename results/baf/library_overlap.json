@@ -1,0 +1,15 @@
+{
+ "n_rules": 400,
+ "pool_size": 2904,
+ "n_transactions": 119323,
+ "union_hit_rate": 0.8952842285225816,
+ "sum_of_hit_rates": 17.514795973953053,
+ "mean_rules_per_flagged_tx": 19.563391620174485,
+ "union_fraud_recall": 0.9851169383416017,
+ "union_fraud_value_capture": 0.9961465415210151,
+ "median_max_jaccard": 0.5164177465407424,
+ "share_rules_with_jaccard_over_0_5": 0.5125,
+ "share_rules_with_jaccard_over_0_9": 0.12,
+ "share_rules_95pct_contained_in_another": 0.875,
+ "n_signature_groups": 63145
+}

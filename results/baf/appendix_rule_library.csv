@@ -1,0 +1,401 @@
+rule_id,family,origin,n_conditions,definition,hits,hit_rate,fraud_hits,precision,recall,fraud_value
+R0000,tree,train,2,device_os=windows > 0.5 AND housing_status=BA > 0.5,6277,0.0526051138506407,481,0.07662896288035685,0.3408929836995039,493070.0
+R0001,tree,train,4,bank_branch_count_8w > 3.5 AND credit_risk_score > 225.5 AND current_address_months_count > 31.5 AND customer_age <= 35,2951,0.02473119180711179,54,0.018298881735005084,0.03827072997873848,64490.0
+R0002,tree,train,2,credit_risk_score > 149.5 AND device_os=windows > 0.5,14885,0.12474543885085021,574,0.03856231105139402,0.4068036853295535,616370.0
+R0003,tree,train,4,device_os=linux <= 0.5 AND device_os=windows > 0.5 AND housing_status=BA > 0.5 AND prev_address_months_count <= -496.5,5837,0.048917643706577946,466,0.07983553195134487,0.33026222537207656,475170.0
+R0004,tree,train,2,has_other_cards <= 0.5 AND housing_status=BA > 0.5,13406,0.1123505107984211,699,0.052140832463076235,0.4953933380581148,651440.0
+R0005,tree,train,3,credit_risk_score > 200.5 AND device_os=windows > 0.5 AND housing_status=BA <= 0.5,4407,0.036933365738374,99,0.0224642614023145,0.07016300496102056,107890.0
+R0006,tree,train,4,current_address_months_count <= 45.5 AND device_os=windows > 0.5 AND housing_status=BA > 0.5 AND velocity_24h > 3196.17,583,0.004885897940883149,33,0.05660377358490566,0.023387668320340185,32400.0
+R0007,tree,train,4,credit_risk_score > 226.5 AND current_address_months_count > 45.5 AND has_other_cards > 0.5 AND housing_status=BA > 0.5,1617,0.013551452779430621,37,0.022881880024737167,0.026222537207654145,45790.0
+R0008,tree,train,4,device_os=linux <= 0.5 AND has_other_cards <= 0.5 AND housing_status=BA > 0.5 AND name_email_similarity > 0.335024,5688,0.047668932225974875,243,0.04272151898734177,0.17221828490432317,274960.0
+R0009,tree,train,4,current_address_months_count > 46.5 AND customer_age > 45 AND device_os=windows <= 0.5 AND phone_home_valid <= 0.5,3035,0.025435163380069223,100,0.032948929159802305,0.07087172218284904,81610.0
+R0010,tree,train,3,credit_risk_score > 154.5 AND device_os=windows > 0.5 AND prev_address_months_count > 87.5,482,0.004039455930541471,7,0.014522821576763486,0.004961020552799433,4100.0
+R0011,tree,train,4,device_os=linux <= 0.5 AND device_os=windows > 0.5 AND housing_status=BA > 0.5 AND proposed_credit_limit <= 1250,4202,0.0352153398757993,253,0.060209424083769635,0.1793054571226081,116270.0
+R0012,tree,train,3,current_address_months_count <= 52.5 AND device_distinct_emails_8w > 1.5 AND proposed_credit_limit > 750,98,0.0008213001684503407,3,0.030612244897959183,0.002126151665485471,4500.0
+R0013,tree,train,3,device_os=other <= 0.5 AND housing_status=BA > 0.5 AND phone_home_valid <= 0.5,6106,0.05117202886283449,469,0.07680969538159188,0.332388377037562,460970.0
+R0014,tree,train,4,credit_risk_score <= 201.5 AND customer_age > 45 AND device_os=windows > 0.5 AND prev_address_months_count <= -496.5,4428,0.037109358631613354,131,0.02958446251129178,0.09284195605953224,67330.0
+R0015,tree,train,4,current_address_months_count > 45.5 AND housing_status=BA > 0.5 AND intended_balcon_amount <= -0.0184236 AND keep_alive_session <= 0.5,6383,0.05349345893080127,423,0.06626977910073634,0.29978738483345146,413680.0
+R0016,tree,train,3,device_os=windows > 0.5 AND name_email_similarity > 0.337243 AND proposed_credit_limit > 1250,3118,0.02613075433906288,151,0.04842847979474022,0.10701630049610206,249300.0
+R0017,tree,train,4,device_os=windows <= 0.5 AND intended_balcon_amount <= -0.0266731 AND name_email_similarity <= 0.238777 AND proposed_credit_limit > 1250,1471,0.01232788314071889,49,0.03331067301155676,0.03472714386959603,79000.0
+R0018,tree,train,4,has_other_cards <= 0.5 AND housing_status=BA > 0.5 AND intended_balcon_amount > -0.0266731 AND zip_count_4w > 1536,634,0.005313309253035877,19,0.02996845425867508,0.013465627214741318,19300.0
+R0019,tree,train,4,credit_risk_score > 169.5 AND device_os=windows > 0.5 AND keep_alive_session > 0.5 AND prev_address_months_count <= -496.5,5454,0.04570786855845059,190,0.034836817015034834,0.1346562721474132,212470.0
+R0020,tree,train,4,credit_risk_score > 167.5 AND device_os=windows > 0.5 AND intended_balcon_amount <= -0.254604 AND prev_address_months_count <= -496.5,8620,0.07224089236777487,454,0.05266821345707657,0.32175761871013464,528960.0
+R0021,tree,train,3,housing_status=BA > 0.5 AND phone_home_valid > 0.5 AND proposed_credit_limit > 1250,2369,0.01985367448019242,89,0.0375685943436049,0.06307583274273565,145500.0
+R0022,tree,train,4,credit_risk_score > 238.5 AND device_os=linux <= 0.5 AND device_os=other > 0.5 AND housing_status=BA > 0.5,1332,0.01116297779975361,39,0.02927927927927928,0.027639971651311126,46190.0
+R0023,tree,train,4,credit_risk_score > 238.5 AND device_os=linux > 0.5 AND housing_status=BA > 0.5 AND phone_mobile_valid > 0.5,785,0.006578781961566504,23,0.02929936305732484,0.01630049610205528,28900.0
+R0024,tree,train,4,customer_age > 35 AND device_os=windows > 0.5 AND housing_status=BA > 0.5 AND keep_alive_session > 0.5,2215,0.018563059929770455,124,0.05598194130925508,0.08788093550673282,129690.0
+R0025,tree,train,2,housing_status=BA > 0.5 AND phone_home_valid <= 0.5,9514,0.07973316125139328,570,0.05991170906033214,0.40396881644223953,543540.0
+R0026,tree,train,4,date_of_birth_distinct_emails_4w > 4.5 AND device_os=windows > 0.5 AND housing_status=BA > 0.5 AND phone_home_valid > 0.5,2296,0.019241889660836554,87,0.03789198606271777,0.06165839829907867,83910.0
+R0027,tree,train,2,credit_risk_score > 149.5 AND current_address_months_count > 44.5,33805,0.28330665504554864,799,0.02363555687028546,0.5662650602409639,837550.0
+R0028,tree,train,4,credit_risk_score > 225.5 AND device_os=windows > 0.5 AND housing_status=BA <= 0.5 AND payment_type=AA <= 0.5,2169,0.01817755168743662,70,0.03227293683725219,0.04961020552799433,84380.0
+R0029,tree,train,3,credit_risk_score <= 185.5 AND current_address_months_count > 44.5 AND device_os=windows > 0.5,13478,0.11295391500381317,297,0.022035910372458823,0.21048901488306165,126020.0
+R0030,tree,train,3,bank_branch_count_8w <= 2.5 AND device_os=windows > 0.5 AND housing_status=BA > 0.5,2287,0.019166464135162542,251,0.10975076519457805,0.1778880226789511,256570.0
+R0031,tree,train,2,credit_risk_score > 163.5 AND has_other_cards <= 0.5,26869,0.22517871659277758,709,0.026387286463954742,0.5024805102763997,781710.0
+R0032,tree,train,3,device_os=windows > 0.5 AND housing_status=BA > 0.5 AND name_email_similarity > 0.355208,3565,0.029876888780872086,192,0.05385694249649369,0.13607370659107015,226990.0
+R0033,tree,train,4,bank_branch_count_8w <= 2.5 AND device_os=windows <= 0.5 AND income > 0.85 AND prev_address_months_count <= -496.5,5429,0.045498353209356114,125,0.023024498065942162,0.0885896527285613,105190.0
+R0034,tree,train,3,current_address_months_count > 45.5 AND housing_status=BA > 0.5 AND income > 0.85,5835,0.04890088247865038,357,0.061182519280205655,0.25301204819277107,355180.0
+R0035,tree,train,2,customer_age > 45 AND housing_status=BA > 0.5,5481,0.04593414513547262,319,0.0582010582010582,0.22608079376328843,314710.0
+R0036,tree,train,3,credit_risk_score > 155.5 AND device_os=windows <= 0.5 AND housing_status=BA > 0.5,7860,0.06587162575530284,205,0.02608142493638677,0.14528703047484054,217370.0
+R0037,tree,train,4,bank_branch_count_8w <= 1.5 AND device_os=other <= 0.5 AND device_os=windows <= 0.5 AND housing_status=BA > 0.5,1942,0.016275152317658793,76,0.03913491246138002,0.05386250885896527,68400.0
+R0038,tree,train,3,credit_risk_score > 151.5 AND housing_status=BA > 0.5 AND intended_balcon_amount > -0.373275,2835,0.023759040587313426,84,0.02962962962962963,0.059532246633593196,104800.0
+R0039,tree,train,4,current_address_months_count > 51.5 AND device_os=windows <= 0.5 AND intended_balcon_amount <= -0.29262 AND proposed_credit_limit > 1250,4100,0.03436051725149385,106,0.025853658536585365,0.07512402551381998,170000.0
+R0040,tree,train,2,device_os=windows > 0.5 AND prev_address_months_count <= -496.5,25339,0.21235637722819573,774,0.03054579896602076,0.5485471296952515,665970.0
+R0041,rulefit,train,3,customer_age > 55 AND device_os=windows <= 0.5 AND keep_alive_session <= 0.5,1494,0.012520637261885806,43,0.028781793842034806,0.03047484053862509,29600.0
+R0042,rulefit,train,2,customer_age > 45 AND device_os=windows > 0.5,7251,0.060767831851361434,298,0.04109777961660461,0.21119773210489015,282920.0
+R0043,rulefit,train,3,customer_age <= 55 AND housing_status=BA > 0.5 AND name_email_similarity <= 0.183908,3581,0.03001097860429255,239,0.06674113376151913,0.1693834160170092,199000.0
+R0044,rulefit,train,2,housing_status=BA > 0.5 AND name_email_similarity > 0.183908,15448,0.12946372451245777,519,0.03359658208182289,0.3678242381289865,515850.0
+R0045,rulefit,train,3,device_os=windows > 0.5 AND housing_status=BA > 0.5 AND name_email_similarity > 0.183908,5036,0.04220477192159098,333,0.06612390786338364,0.23600283486888732,358570.0
+R0046,rulefit,train,3,credit_risk_score <= 255.5 AND housing_status=BA > 0.5 AND name_email_similarity <= 0.249139,5702,0.04778626082146778,318,0.055769905296387236,0.22537207654145996,208670.0
+R0047,rulefit,train,3,credit_risk_score > 255.5 AND current_address_months_count <= 44.5 AND has_other_cards <= 0.5,1053,0.008824786503859273,31,0.029439696106362774,0.021970233876683204,43790.0
+R0048,rulefit,train,2,device_os=windows > 0.5 AND proposed_credit_limit > 1250,4698,0.03937212440183368,295,0.06279267773520647,0.2090715804394047,482600.0
+R0049,rulefit,train,2,customer_age <= 55 AND housing_status=BA > 0.5,18036,0.1511527534507178,686,0.038035041029053,0.4861800141743444,644150.0
+R0050,rulefit,train,3,customer_age <= 55 AND device_os=windows > 0.5 AND housing_status=BA > 0.5,5702,0.04778626082146778,411,0.07207997193967029,0.29128277817150955,420980.0
+R0051,rulefit,train,2,customer_age > 55 AND income > 0.85,1216,0.010190826579955247,77,0.06332236842105263,0.05457122608079376,68390.0
+R0052,rulefit,train,3,customer_age > 55 AND income > 0.85 AND velocity_4w > 4917.26,52,0.0004357919261165073,5,0.09615384615384616,0.003543586109142452,7500.0
+R0053,rulefit,train,2,date_of_birth_distinct_emails_4w <= 3.5 AND payment_type=AA <= 0.5,7807,0.06542745321522254,266,0.03407198667862175,0.18851878100637845,226820.0
+R0054,rulefit,train,3,employment_status=CC > 0.5 AND income <= 0.85 AND name_email_similarity <= 0.0738404,143,0.001198427796820395,4,0.027972027972027972,0.002834868887313962,2400.0
+R0055,rulefit,train,3,credit_risk_score <= 266.5 AND device_distinct_emails_8w <= 0.5 AND income > 0.85,84,0.0007039715729574348,3,0.03571428571428571,0.002126151665485471,2690.0
+R0056,rulefit,train,1,income > 0.85,27715,0.2322687160061346,625,0.02255096518130976,0.44294826364280654,534840.0
+R0057,rulefit,train,3,credit_risk_score <= 266.5 AND device_os=windows > 0.5 AND email_is_free > 0.5,14984,0.12557511963326434,438,0.029231179925253602,0.3104181431608788,312170.0
+R0058,rulefit,train,3,customer_age <= 45 AND name_email_similarity <= 0.34882 AND proposed_credit_limit > 1950,203,0.0017012646346471342,30,0.1477832512315271,0.021261516654854713,60000.0
+R0059,rulefit,train,2,bank_branch_count_8w > 0.5 AND credit_risk_score > 237.5,8832,0.07401758252809601,294,0.03328804347826087,0.2083628632175762,381780.0
+R0060,rulefit,train,2,customer_age <= 55 AND device_os=windows > 0.5,28691,0.2404481952347829,701,0.024432748945662403,0.4968107725017718,596280.0
+R0061,rulefit,train,3,customer_age > 55 AND income <= 0.85 AND intended_balcon_amount > -1.41444,3056,0.025611156273308584,67,0.021924083769633507,0.04748405386250886,51400.0
+R0062,rulefit,train,3,customer_age > 55 AND days_since_request > 2.85063 AND income > 0.85,34,0.00028494087476848553,5,0.14705882352941177,0.003543586109142452,5200.0
+R0063,rulefit,train,3,current_address_months_count > 30.5 AND days_since_request > 0.742551 AND intended_balcon_amount <= -1.08123,1082,0.009067824308808863,34,0.031423290203327174,0.024096385542168676,22290.0
+R0064,rulefit,train,2,customer_age <= 65 AND proposed_credit_limit > 1950,763,0.006394408454363366,105,0.13761467889908258,0.0744153082919915,210000.0
+R0065,rulefit,train,3,bank_branch_count_8w <= 1.5 AND device_os=windows > 0.5 AND prev_address_months_count <= -496.5,6305,0.05283977104162651,336,0.053291038858049165,0.23812898653437278,304370.0
+R0066,rulefit,train,2,customer_age > 45 AND velocity_24h <= 4337.44,10240,0.08581748698909682,215,0.02099609375,0.15237420269312543,195420.0
+R0067,rulefit,train,3,date_of_birth_distinct_emails_4w > 2.5 AND device_os=windows > 0.5 AND has_other_cards <= 0.5,21832,0.18296556405722283,624,0.028581898131183583,0.442239546420978,523150.0
+R0068,rulefit,train,3,email_is_free <= 0.5 AND name_email_similarity <= 0.00789207 AND session_length_in_minutes <= 4.98061,40,0.00033522455855115944,3,0.075,0.002126151665485471,1900.0
+R0069,rulefit,train,3,credit_risk_score <= 255.5 AND customer_age > 55 AND days_since_request <= 0.0155268,1970,0.016509809508644602,61,0.030964467005076143,0.04323175053153792,39100.0
+R0070,rulefit,train,2,credit_risk_score > 255.5 AND days_since_request <= 0.608546,6411,0.05372811612178708,282,0.04398689751988769,0.1998582565556343,379300.0
+R0071,rulefit,train,3,credit_risk_score > 332.5 AND date_of_birth_distinct_emails_4w > 1.5 AND session_length_in_minutes <= 4.08648,144,0.001206808410784174,11,0.0763888888888889,0.007795889440113395,15700.0
+R0072,rulefit,train,2,date_of_birth_distinct_emails_4w <= 0.5 AND has_other_cards <= 0.5,56,0.00046931438197162325,4,0.07142857142857142,0.002834868887313962,4200.0
+R0073,rulefit,train,3,intended_balcon_amount <= -0.602999 AND name_email_similarity <= 0.206 AND proposed_credit_limit > 1700,111,0.0009302481499794675,28,0.25225225225225223,0.019844082211197732,56000.0
+R0074,rulefit,train,3,intended_balcon_amount <= -0.602999 AND name_email_similarity > 0.206 AND proposed_credit_limit > 1700,456,0.0038215599674832177,54,0.11842105263157894,0.03827072997873848,107800.0
+R0075,rulefit,train,3,email_is_free > 0.5 AND proposed_credit_limit > 1950 AND zip_count_4w <= 1475.5,230,0.0019275412116691668,41,0.1782608695652174,0.029057406094968107,82000.0
+R0076,rulefit,train,2,credit_risk_score > 340.5 AND name_email_similarity > 0.697523,84,0.0007039715729574348,3,0.03571428571428571,0.002126151665485471,4500.0
+R0077,rulefit,train,3,date_of_birth_distinct_emails_4w <= 2.5 AND device_distinct_emails_8w <= 0.5 AND name_email_similarity > 0.10937,37,0.0003100827166598225,0,0.0,0.0,0.0
+R0078,rulefit,train,3,bank_months_count <= 29.5 AND customer_age > 55 AND employment_status=CA > 0.5,2045,0.017138355555928027,79,0.03863080684596577,0.05598866052445074,74490.0
+R0079,rulefit,train,3,device_distinct_emails_8w <= 0.5 AND employment_status=CB <= 0.5 AND session_length_in_minutes <= 54.9346,413,0.0034611935670407212,4,0.009685230024213076,0.002834868887313962,1100.0
+R0080,rulefit,train,3,current_address_months_count > 117.5 AND customer_age > 65 AND employment_status=CB > 0.5,71,0.000595023591428308,0,0.0,0.0,0.0
+R0081,rulefit,train,2,bank_branch_count_8w <= 2.5 AND device_os=windows > 0.5,9541,0.0799594378284153,405,0.04244838067288544,0.2870304748405386,345580.0
+R0082,rulefit,train,2,bank_branch_count_8w > 2.5 AND proposed_credit_limit > 1700,408,0.0034192904972218264,35,0.0857843137254902,0.024805102763997167,70000.0
+R0083,rulefit,train,3,date_of_birth_distinct_emails_4w <= 1.5 AND employment_status=CA > 0.5 AND name_email_similarity > 0.353777,253,0.0021202953328360837,11,0.043478260869565216,0.007795889440113395,12100.0
+R0084,rulefit,train,3,customer_age <= 45 AND device_distinct_emails_8w <= 0.5 AND has_other_cards <= 0.5,234,0.0019610636675242827,3,0.01282051282051282,0.002126151665485471,2990.0
+R0085,rulefit,train,3,credit_risk_score <= 333.5 AND credit_risk_score > 302.5 AND email_is_free > 0.5,517,0.004332777419273736,34,0.06576402321083172,0.024096385542168676,46200.0
+R0086,rulefit,train,3,proposed_credit_limit > 1700 AND session_length_in_minutes <= 29.8454 AND zip_count_4w > 2226,175,0.0014666074436613227,22,0.12571428571428572,0.01559177888022679,43900.0
+R0087,rulefit,train,3,name_email_similarity > 0.28781 AND proposed_credit_limit > 1700 AND session_length_in_minutes <= 45.5183,547,0.004584195838187106,59,0.10786106032906764,0.041814316087880936,117800.0
+R0088,rulefit,train,2,housing_status=BA > 0.5 AND session_length_in_minutes > 45.5183,88,0.0007374940288125508,9,0.10227272727272728,0.0063784549964564135,8300.0
+R0089,rulefit,train,2,date_of_birth_distinct_emails_4w <= 0.5 AND phone_home_valid > 0.5,79,0.00066206850313854,2,0.02531645569620253,0.001417434443656981,2200.0
+R0090,rulefit,train,3,bank_months_count > 27.5 AND foreign_request > 0.5 AND zip_count_4w > 1213.5,249,0.0020867728769809676,12,0.04819277108433735,0.008504606661941885,11890.0
+R0091,rulefit,train,3,credit_risk_score <= 338.5 AND date_of_birth_distinct_emails_4w <= 3.5 AND session_length_in_minutes > 9.00429,2863,0.02399369777829924,73,0.02549772965420887,0.0517363571934798,54200.0
+R0092,rulefit,train,1,credit_risk_score > 338.5,196,0.0016426003369006813,16,0.08163265306122448,0.011339475549255847,22500.0
+R0093,rulefit,train,3,credit_risk_score > 338.5 AND velocity_4w <= 5132.06 AND zip_count_4w > 1335,52,0.0004357919261165073,5,0.09615384615384616,0.003543586109142452,7000.0
+R0094,rulefit,train,2,intended_balcon_amount <= -1.09267 AND session_length_in_minutes > 30.4567,610,0.005112174517905182,15,0.02459016393442623,0.010630758327427357,12900.0
+R0095,rulefit,train,2,days_since_request > 0.0124534 AND proposed_credit_limit > 1950,381,0.0031930139201997937,42,0.11023622047244094,0.029766123316796598,84000.0
+R0096,rulefit,train,3,bank_months_count > 25.5 AND days_since_request > 0.0124534 AND proposed_credit_limit > 1950,88,0.0007374940288125508,11,0.125,0.007795889440113395,22000.0
+R0097,rulefit,train,3,current_address_months_count <= 125.5 AND device_os=windows > 0.5 AND velocity_24h <= 2728.66,1760,0.014749880576251016,48,0.02727272727272727,0.03401842664776754,41490.0
+R0098,rulefit,train,3,device_distinct_emails_8w > 1.5 AND has_other_cards <= 0.5 AND session_length_in_minutes > 41.4293,38,0.00031846333062360147,4,0.10526315789473684,0.002834868887313962,5200.0
+R0099,rulefit,train,3,current_address_months_count > 26.5 AND name_email_similarity > 0.0224128 AND velocity_24h <= 2671.74,6549,0.05488464084878858,93,0.014200641319285386,0.06591070163004961,74490.0
+R0100,rulefit,train,2,customer_age > 55 AND email_is_free <= 0.5,2309,0.01935083764236568,52,0.02252057167605024,0.0368532955350815,42890.0
+R0101,rulefit,train,2,email_is_free > 0.5 AND proposed_credit_limit > 1950,370,0.003100827166598225,68,0.1837837837837838,0.04819277108433735,136000.0
+R0102,rulefit,train,2,credit_risk_score > 278.5 AND current_address_months_count > 178.5,811,0.006796677924624758,45,0.055487053020961775,0.031892274982282066,61600.0
+R0103,rulefit,train,2,housing_status=BA > 0.5 AND name_email_similarity <= 0.202363,4687,0.03927993764823211,313,0.06678045658203542,0.2218284904323175,258990.0
+R0104,rulefit,train,3,housing_status=BA > 0.5 AND name_email_similarity <= 0.48732 AND name_email_similarity > 0.202363,5567,0.04665487793635762,233,0.041853781210705945,0.16513111268603828,205290.0
+R0105,rulefit,train,3,device_distinct_emails_8w <= 1.5 AND phone_home_valid > 0.5 AND proposed_credit_limit > 1950,257,0.0021538177886911997,25,0.09727626459143969,0.01771793054571226,50000.0
+R0106,rulefit,train,3,credit_risk_score > 0.5 AND customer_age <= 35 AND device_distinct_emails_8w > 1.5,834,0.0069894320457916746,40,0.047961630695443645,0.028348688873139617,23800.0
+R0107,rulefit,train,2,customer_age > 35 AND device_distinct_emails_8w > 1.5,940,0.007877777125952248,77,0.08191489361702127,0.05457122608079376,57800.0
+R0108,rulefit,train,3,bank_months_count <= 21.5 AND customer_age > 55 AND zip_count_4w > 2815,279,0.002338191295894337,5,0.017921146953405017,0.003543586109142452,6400.0
+R0109,rulefit,train,3,days_since_request > 1.65036 AND housing_status=BA > 0.5 AND velocity_24h <= 3422.04,111,0.0009302481499794675,3,0.02702702702702703,0.002126151665485471,3200.0
+R0110,rulefit,train,3,credit_risk_score > 221.5 AND date_of_birth_distinct_emails_4w <= 2.5 AND velocity_24h > 3754.27,454,0.00380479873955566,51,0.11233480176211454,0.03614457831325301,68300.0
+R0111,rulefit,train,3,credit_risk_score > 221.5 AND date_of_birth_distinct_emails_4w > 2.5 AND device_distinct_emails_8w <= 1.5,13823,0.11584522682131693,368,0.026622296173044926,0.26080793763288446,468860.0
+R0112,rulefit,train,3,credit_risk_score > 315.5 AND current_address_months_count > 147.5 AND days_since_request > 0.00551128,244,0.002044869807162073,14,0.05737704918032787,0.009922041105598866,19000.0
+R0113,rulefit,train,3,date_of_birth_distinct_emails_4w <= 1.5 AND days_since_request > 0.0150441 AND name_email_similarity <= 0.0793509,39,0.0003268439445873805,0,0.0,0.0,0.0
+R0114,rulefit,train,3,date_of_birth_distinct_emails_4w <= 1.5 AND income <= 0.75 AND name_email_similarity > 0.0288108,867,0.007265992306596381,21,0.02422145328719723,0.014883061658398299,14700.0
+R0115,rulefit,train,3,days_since_request <= 0.00546375 AND payment_type=AC <= 0.5 AND proposed_credit_limit > 1700,124,0.0010391961315085944,14,0.11290322580645161,0.009922041105598866,28000.0
+R0116,rulefit,train,3,days_since_request <= 0.0244409 AND housing_status=BA <= 0.5 AND proposed_credit_limit > 1950,273,0.0022879076121116635,13,0.047619047619047616,0.009213323883770375,26000.0
+R0117,rulefit,train,3,housing_status=BA > 0.5 AND name_email_similarity <= 0.28781 AND proposed_credit_limit > 1950,148,0.00124033086663929,42,0.28378378378378377,0.029766123316796598,84000.0
+R0118,rulefit,train,3,credit_risk_score <= 340.5 AND credit_risk_score > 326.5 AND date_of_birth_distinct_emails_4w <= 8.5,171,0.0014330849878062067,17,0.09941520467836257,0.012048192771084338,22500.0
+R0119,rulefit,train,3,current_address_months_count > 149.5 AND housing_status=BA <= 0.5 AND proposed_credit_limit > 1700,93,0.0007793970986314457,5,0.053763440860215055,0.003543586109142452,9900.0
+R0120,rulefit,train,2,bank_branch_count_8w > 1.5 AND credit_risk_score > 259.5,4149,0.034771167335719014,143,0.034466136418414076,0.10134656272147413,188910.0
+R0121,rulefit,train,2,credit_risk_score > 235.5 AND zip_count_4w <= 1532.5,8182,0.06857018345163966,278,0.03397702273282816,0.19702338766832034,364880.0
+R0122,rulefit,train,3,credit_risk_score > 322.5 AND days_since_request > 0.0230894 AND zip_count_4w <= 1220.5,69,0.0005782623635007501,3,0.043478260869565216,0.002126151665485471,4500.0
+R0123,rulefit,train,2,credit_risk_score <= 295 AND employment_status=CC > 0.5,3603,0.03019535211149569,90,0.02497918401332223,0.06378454996456413,62000.0
+R0124,rulefit,train,3,credit_risk_score <= 295 AND employment_status=CC > 0.5 AND session_length_in_minutes <= 43.3135,3552,0.02976794079934296,90,0.02533783783783784,0.06378454996456413,62000.0
+R0125,rulefit,train,2,credit_risk_score > 312.5 AND name_email_similarity <= 0.16743,118,0.0009889124477259204,16,0.13559322033898305,0.011339475549255847,23000.0
+R0126,rulefit,train,2,credit_risk_score > 312.5 AND name_email_similarity > 0.16743,752,0.006302221700761798,46,0.061170212765957445,0.03260099220411056,65200.0
+R0127,rulefit,train,3,bank_months_count <= 24.5 AND credit_risk_score > 312.5 AND name_email_similarity > 0.16743,515,0.004316016191346178,29,0.05631067961165048,0.020552799433026223,42000.0
+R0128,rulefit,train,3,date_of_birth_distinct_emails_4w <= 1.5 AND prev_address_months_count <= 317.5 AND velocity_24h <= 4433.39,718,0.006017280825993313,26,0.036211699164345405,0.01842664776754075,23300.0
+R0129,rulefit,train,3,housing_status=BA > 0.5 AND session_length_in_minutes <= 43.0295 AND zip_count_4w <= 3459,18756,0.15718679550463868,762,0.04062699936020473,0.5400425230333097,711340.0
+R0130,rulefit,train,3,housing_status=BA > 0.5 AND intended_balcon_amount <= -0.566802 AND session_length_in_minutes > 43.0295,59,0.0004944562238629602,7,0.11864406779661017,0.004961020552799433,5600.0
+R0131,rulefit,train,3,housing_status=BA > 0.5 AND intended_balcon_amount > -0.566802 AND session_length_in_minutes > 43.0295,44,0.0003687470144062754,3,0.06818181818181818,0.002126151665485471,4200.0
+R0132,rulefit,train,3,device_os=macintosh > 0.5 AND name_email_similarity <= 0.297168 AND velocity_4w <= 6036.22,2634,0.02207453718059385,74,0.02809415337889142,0.05244507441530829,50900.0
+R0133,rulefit,train,3,credit_risk_score > 256.5 AND days_since_request > 0.0138008 AND velocity_24h > 2980.49,2472,0.020716877718461653,97,0.03923948220064725,0.06874557051736357,132290.0
+R0134,rulefit,train,3,device_os=windows <= 0.5 AND proposed_credit_limit > 1700 AND velocity_24h <= 4841.53,301,0.002522564803097475,25,0.08305647840531562,0.01771793054571226,50000.0
+R0135,rulefit,train,1,credit_risk_score > 247.5,8136,0.06818467520930584,334,0.04105211406096362,0.23671155209071582,440390.0
+R0136,rulefit,train,2,credit_risk_score > 247.5 AND device_distinct_emails_8w <= 1.5,8057,0.06752260670616729,316,0.03922055355591411,0.22395464209780297,416490.0
+R0137,rulefit,train,3,payment_type=AC > 0.5 AND proposed_credit_limit > 1250 AND velocity_4w <= 4894.6,2483,0.020809064472063224,157,0.06322996375352397,0.111268603827073,263100.0
+R0138,rulefit,train,2,credit_risk_score > 292.5 AND velocity_6h <= 11080,1914,0.01604049512667298,121,0.06321839080459771,0.08575478384124734,166000.0
+R0139,rulefit,train,3,bank_branch_count_8w <= 2.5 AND proposed_credit_limit > 1950 AND velocity_6h > 304.755,371,0.003109207780562004,73,0.1967654986522911,0.0517363571934798,146000.0
+R0140,rulefit,train,3,device_os=windows > 0.5 AND name_email_similarity > 0.116922 AND velocity_24h <= 8264.32,27990,0.23457338484617382,678,0.02422293676312969,0.4805102763997165,596490.0
+R0141,rulefit,train,2,customer_age > 75 AND session_length_in_minutes > 4.88411,83,0.0006955909589936559,2,0.024096385542168676,0.001417434443656981,3000.0
+R0142,rulefit,train,3,housing_status=BA > 0.5 AND name_email_similarity <= 0.0229392 AND session_length_in_minutes <= 3.56181,42,0.0003519857864787174,5,0.11904761904761904,0.003543586109142452,2800.0
+R0143,rulefit,train,3,customer_age <= 65 AND phone_home_valid <= 0.5 AND proposed_credit_limit > 1700,513,0.00429925496341862,85,0.16569200779727095,0.060240963855421686,169600.0
+R0144,rulefit,train,3,customer_age > 65 AND velocity_24h > 4700.83 AND zip_count_4w <= 1624,377,0.0031594914643446777,14,0.03713527851458886,0.009922041105598866,11000.0
+R0145,rulefit,train,2,device_distinct_emails_8w > 1.5 AND velocity_4w <= 5119.18,1689,0.014154856984822708,112,0.06631142687981054,0.07937632884479093,77200.0
+R0146,rulefit,train,3,credit_risk_score <= 143.5 AND device_distinct_emails_8w > 1.5 AND velocity_4w > 5119.18,74,0.000620165433319645,3,0.04054054054054054,0.002126151665485471,900.0
+R0147,rulefit,train,2,date_of_birth_distinct_emails_4w > 4.5 AND proposed_credit_limit > 1700,650,0.005447399076456342,82,0.12615384615384614,0.058114812189936214,163700.0
+R0148,rulefit,train,3,date_of_birth_distinct_emails_4w > 4.5 AND name_email_similarity <= 0.200266 AND proposed_credit_limit > 1700,117,0.0009805318337621413,27,0.23076923076923078,0.01913536498936924,53900.0
+R0149,rulefit,train,3,credit_risk_score > 327.5 AND has_other_cards <= 0.5 AND proposed_credit_limit <= 1950,244,0.002044869807162073,20,0.08196721311475409,0.014174344436569808,27000.0
+R0150,rulefit,train,3,credit_risk_score <= 340.5 AND credit_risk_score > 332.5 AND name_email_similarity > 0.584195,62,0.0005195980657542972,4,0.06451612903225806,0.002834868887313962,4700.0
+R0151,rulefit,train,3,customer_age <= 65 AND date_of_birth_distinct_emails_4w <= 4.5 AND velocity_24h > 4015.42,9746,0.08167746369099001,229,0.023496819207880156,0.16229624379872432,178710.0
+R0152,rulefit,train,2,customer_age > 65 AND phone_home_valid <= 0.5,282,0.0023633331377856744,27,0.09574468085106383,0.01913536498936924,20200.0
+R0153,rulefit,train,3,customer_age > 65 AND housing_status=BA > 0.5 AND phone_home_valid <= 0.5,88,0.0007374940288125508,14,0.1590909090909091,0.009922041105598866,13300.0
+R0154,rulefit,train,2,customer_age > 65 AND phone_home_valid > 0.5,797,0.006679349329131852,17,0.02132998745294856,0.012048192771084338,13100.0
+R0155,rulefit,train,3,credit_risk_score > 110.5 AND payment_type=AB <= 0.5 AND proposed_credit_limit > 1700,434,0.0036371864602800803,77,0.1774193548387097,0.05457122608079376,153600.0
+R0156,rulefit,train,3,device_os=windows <= 0.5 AND payment_type=AB > 0.5 AND proposed_credit_limit > 1700,168,0.0014079431459148696,8,0.047619047619047616,0.005669737774627924,16000.0
+R0157,rulefit,train,2,device_os=windows > 0.5 AND source=INTERNET <= 0.5,28,0.00023465719098581162,1,0.03571428571428571,0.0007087172218284905,1500.0
+R0158,rulefit,train,3,date_of_birth_distinct_emails_4w <= 1.5 AND source=INTERNET > 0.5 AND zip_count_4w > 640.5,1265,0.010601476664180418,44,0.034782608695652174,0.03118355776045358,35600.0
+R0159,rulefit,train,2,proposed_credit_limit > 505 AND velocity_6h > 359.312,26992,0.2262095321103224,589,0.021821280379371664,0.41743444365698085,858530.0
+R0160,rulefit,train,2,date_of_birth_distinct_emails_4w <= 2.5 AND proposed_credit_limit <= 1750,5172,0.043344535420664916,167,0.032289249806651196,0.11835577604535791,125110.0
+R0161,rulefit,train,3,date_of_birth_distinct_emails_4w <= 2.5 AND days_since_request <= 0.000657104 AND proposed_credit_limit <= 1750,119,0.0009972930616896994,2,0.01680672268907563,0.001417434443656981,1200.0
+R0162,rulefit,train,3,date_of_birth_distinct_emails_4w <= 2.5 AND days_since_request > 0.000657104 AND proposed_credit_limit <= 1750,5053,0.04234724235897522,165,0.032653868988719574,0.11693834160170093,123910.0
+R0163,rulefit,train,3,current_address_months_count > 51.5 AND payment_type=AC > 0.5 AND zip_count_4w > 3465.5,335,0.0028075056778659605,6,0.01791044776119403,0.004252303330970942,5100.0
+R0164,rulefit,train,3,date_of_birth_distinct_emails_4w <= 3.5 AND velocity_4w > 5659.17 AND zip_count_4w <= 3067,84,0.0007039715729574348,1,0.011904761904761904,0.0007087172218284905,200.0
+R0165,rulefit,train,2,bank_branch_count_8w <= 707.5 AND date_of_birth_distinct_emails_4w <= 2.5,4617,0.03869329467076758,172,0.03725362789690275,0.12189936215450035,148610.0
+R0166,rulefit,train,3,credit_risk_score <= 292.5 AND current_address_months_count > 42.5 AND customer_age > 65,840,0.007039715729574348,41,0.04880952380952381,0.029057406094968107,31400.0
+R0167,skope,train,3,current_address_months_count > 43.5 AND device_os=windows > 0.5 AND housing_status=BA > 0.5,5518,0.04624422785213245,440,0.07973903588256614,0.3118355776045358,453280.0
+R0168,skope,train,3,device_os=linux <= 0.5 AND housing_status=BA > 0.5 AND intended_balcon_amount > -0.21972,2938,0.024622243825582663,60,0.02042205582028591,0.042523033309709427,60000.0
+R0169,skope,train,3,name_email_similarity > 0.24981 AND prev_address_months_count <= -496.5 AND proposed_credit_limit > 1250,8706,0.07296162516865985,245,0.028141511601194578,0.17363571934798017,399900.0
+R0170,skope,train,3,device_os=windows > 0.5 AND housing_status=BA > 0.5 AND intended_balcon_amount > 20.8888,653,0.005472540918347678,23,0.03522205206738132,0.01630049610205528,23500.0
+R0171,skope,train,2,current_address_months_count > 42.5 AND device_os=windows > 0.5,20968,0.1757247135925178,702,0.033479587943533,0.49751948972360027,615990.0
+R0172,skope,train,3,current_address_months_count > 42.5 AND device_os=windows > 0.5 AND housing_status=BA > 0.5,5539,0.046420220745371804,441,0.07961725943311067,0.31254429482636426,453480.0
+R0173,skope,train,3,has_other_cards <= 0.5 AND housing_status=BA > 0.5 AND prev_address_months_count <= -496.5,12258,0.10272956596800281,678,0.05531081742535487,0.4805102763997165,630440.0
+R0174,skope,train,3,credit_risk_score <= 197.5 AND date_of_birth_distinct_emails_4w <= 3.5 AND housing_status=BA > 0.5,1444,0.012101606563696856,65,0.045013850415512466,0.04606661941885188,33300.0
+R0175,skope,train,3,has_other_cards <= 0.5 AND housing_status=BA > 0.5 AND phone_home_valid > 0.5,6312,0.05289843533937296,190,0.030101394169835233,0.1346562721474132,170890.0
+R0176,skope,train,3,customer_age > 45 AND device_os=windows > 0.5 AND housing_status=BA <= 0.5,5008,0.04197011473060516,97,0.019369009584664535,0.06874557051736357,64620.0
+R0177,skope,train,3,device_os=windows > 0.5 AND housing_status=BA > 0.5 AND name_email_similarity <= 0.33381,2599,0.021781215691861585,275,0.1058099268949596,0.19489723600283487,249180.0
+R0178,skope,train,3,device_os=windows > 0.5 AND housing_status=BA > 0.5 AND name_email_similarity <= 0.287738,2330,0.019526830535605038,260,0.11158798283261803,0.18426647767540752,235980.0
+R0179,skope,train,2,credit_risk_score > 201.5 AND housing_status=BA > 0.5,7756,0.06500004190306982,430,0.055440948942754,0.30474840538625086,554840.0
+R0180,skope,train,2,current_address_months_count > 31.5 AND device_os=windows > 0.5,23770,0.1992071939190265,753,0.03167858645351283,0.5336640680368533,648970.0
+R0181,skope,train,3,device_os=windows > 0.5 AND housing_status=BA > 0.5 AND income > 0.55,4769,0.03996714799326199,394,0.0826169008177815,0.27923458540042523,413890.0
+R0182,skope,train,3,housing_status=BA > 0.5 AND intended_balcon_amount <= -0.208316 AND phone_home_valid <= 0.5,7667,0.0642541672602935,520,0.06782313812442937,0.36853295535081504,497440.0
+R0183,skope,train,3,customer_age > 45 AND housing_status=BA > 0.5 AND keep_alive_session <= 0.5,2674,0.02240976173914501,210,0.07853403141361257,0.148830616583983,207710.0
+R0184,skope,train,3,credit_risk_score > 212.5 AND current_address_months_count <= 42.5 AND device_os=windows > 0.5,1341,0.011238403325427622,36,0.026845637583892617,0.025513819985825654,50280.0
+R0185,skope,train,3,current_address_months_count <= 41.5 AND housing_status=BA > 0.5 AND intended_balcon_amount <= -0.669261,1800,0.015085105134802176,46,0.025555555555555557,0.03260099220411056,38690.0
+R0186,skope,train,3,current_address_months_count > 41.5 AND device_os=windows <= 0.5 AND housing_status=BA > 0.5,11127,0.09325109157496879,284,0.025523501393007998,0.2012756909992913,232780.0
+R0187,skope,train,3,housing_status=BA > 0.5 AND intended_balcon_amount <= 17.7421 AND prev_address_months_count <= 11.5,15078,0.12636289734585957,716,0.04748640403236504,0.5074415308291992,665140.0
+R0188,skope,train,3,customer_age > 45 AND device_os=windows <= 0.5 AND housing_status=BA > 0.5,3238,0.027136428014716357,118,0.03644224830142063,0.08362863217576187,96410.0
+R0189,skope,train,3,bank_branch_count_8w <= 15.5 AND credit_risk_score <= 177.5 AND housing_status=BA > 0.5,6112,0.05122231254661717,210,0.034358638743455495,0.148830616583983,83300.0
+R0190,skope,train,2,credit_risk_score > 177.5 AND housing_status=BA > 0.5,10265,0.0860270023381913,513,0.04997564539698003,0.3635719347980156,630040.0
+R0191,skope,train,3,housing_status=BA > 0.5 AND keep_alive_session <= 0.5 AND proposed_credit_limit <= 1250,6818,0.057139026005045127,287,0.04209445585215606,0.20340184266477676,127660.0
+R0192,skope,train,2,housing_status=BA > 0.5 AND proposed_credit_limit > 1250,4981,0.04174383815358313,328,0.06585023087733387,0.23245924875974486,539300.0
+R0193,uni,train,1,customer_age > 40,20725,0.1736882243993195,470,0.022677925211097707,0.3330970942593905,414830.0
+R0194,uni,train,2,date_of_birth_distinct_emails_4w <= 2 AND date_of_birth_distinct_emails_4w > -998,5230,0.0438306110305641,185,0.03537284894837476,0.13111268603827073,161110.0
+R0195,bi,train,2,current_address_months_count > 48 AND housing_status=BA > 0,16019,0.1342490550857756,705,0.04401023784256196,0.49964564138908574,672860.0
+R0196,bi,train,2,credit_risk_score > 124 AND housing_status=BA > 0,14975,0.12549969410759032,666,0.04447412353923205,0.47200566973777464,706640.0
+R0197,bi,train,2,housing_status=BA > 0 AND income > 0.6,12447,0.10431350200715704,574,0.04611552984654937,0.4068036853295535,565550.0
+R0198,bi,train,3,date_of_birth_distinct_emails_4w <= 9 AND date_of_birth_distinct_emails_4w > -998 AND device_os=windows > 0,19527,0.16364824887071228,607,0.03108516413171506,0.4301913536498937,534690.0
+R0199,bi,train,2,customer_age > 40 AND device_os=windows > 0,7251,0.060767831851361434,298,0.04109777961660461,0.21119773210489015,282920.0
+R0200,bi,train,2,credit_risk_score > 124 AND current_address_months_count > 48,42231,0.3539217083043504,889,0.021050886789325377,0.630049610205528,862160.0
+R0201,bi,train,2,credit_risk_score > 256 AND current_address_months_count > 48,4725,0.03959840097885571,244,0.05164021164021164,0.17292700212615167,328110.0
+R0202,bi,train,2,credit_risk_score > 124 AND prev_address_months_count <= -998,54839,0.4595844891596758,1001,0.01825343277594413,0.7094259390503189,940820.0
+R0203,bi,train,2,credit_risk_score > 226 AND proposed_credit_limit > 1500,441,0.003695850758026533,75,0.17006802721088435,0.05315379163713678,149600.0
+R0204,bi,train,2,phone_mobile_valid > 0 AND proposed_credit_limit > 1500,716,0.006000519598065754,101,0.14106145251396648,0.07158043940467754,201700.0
+R0205,bi,train,2,credit_risk_score > 178 AND proposed_credit_limit > 500,20506,0.1718528699412519,529,0.0257973276114308,0.37491141034727143,775030.0
+R0206,bi,train,3,credit_risk_score > 178 AND date_of_birth_distinct_emails_4w <= 9 AND date_of_birth_distinct_emails_4w > -998,21158,0.1773170302456358,551,0.02604215899423386,0.3905031892274982,649780.0
+R0207,bi,train,2,credit_risk_score > 178 AND customer_age > 40,7398,0.06199978210403694,283,0.03825358204920249,0.2005669737774628,338210.0
+R0208,bi,train,3,credit_risk_score > 178 AND date_of_birth_distinct_emails_4w <= 6 AND date_of_birth_distinct_emails_4w > -998,12570,0.10534431752470186,363,0.028878281622911693,0.25726435152374205,432110.0
+R0209,bi,train,2,credit_risk_score > 124 AND customer_age > 40,13063,0.1094759602088449,381,0.029166347699609584,0.27002126151665484,385830.0
+R0210,bi,train,2,credit_risk_score > 124 AND income > 0.6,36788,0.30830602649950134,760,0.02065891051429814,0.5386250885896527,737940.0
+R0211,bi,train,2,credit_risk_score > 226 AND source=INTERNET > 0,13233,0.11090066458268732,441,0.033325776467921106,0.31254429482636426,569660.0
+R0212,bi,train,2,credit_risk_score > 226 AND email_is_free > 0,6499,0.054465610150599635,288,0.044314509924603784,0.20411055988660523,368160.0
+R0213,bi,train,3,credit_risk_score > 226 AND date_of_birth_distinct_emails_4w <= 6 AND date_of_birth_distinct_emails_4w > -998,5356,0.04488656839000025,237,0.04424943988050784,0.16796598157335224,309200.0
+R0214,bi,train,2,proposed_credit_limit > 500 AND source=INTERNET > 0,27001,0.2262849576359964,592,0.021925113884670937,0.4195605953224663,861030.0
+R0215,bi,train,3,customer_age > 40 AND device_distinct_emails_8w <= 1 AND device_distinct_emails_8w > -998,20183,0.1691459316309513,422,0.02090868552742407,0.29907866761162294,379530.0
+R0216,bi,train,3,date_of_birth_distinct_emails_4w <= 6 AND date_of_birth_distinct_emails_4w > -998 AND income > 0.6,21589,0.18092907486402454,436,0.02019546991523461,0.30900070871722185,394000.0
+R0217,bi,train,2,credit_risk_score > 256 AND employment_status=CA > 0,5588,0.04683087082959698,259,0.046349319971367216,0.18355776045357902,348600.0
+R0218,bi,train,2,employment_status=CA > 0 AND income > 0.8,21823,0.1828901385315488,531,0.024332126655363606,0.37632884479092843,463650.0
+R0219,bi,train,3,date_of_birth_distinct_emails_4w <= 6 AND date_of_birth_distinct_emails_4w > -998 AND email_is_free > 0,20815,0.1744424796560596,424,0.020369925534470333,0.30049610205527993,348320.0
+R0220,tree,legacy,3,date_of_birth_distinct_emails_4w <= 3.5 AND has_other_cards <= 0.5 AND housing_status=BA > 0.5,1704,0.014280566194279393,154,0.0903755868544601,0.10914245216158752,153210.0
+R0221,tree,legacy,4,bank_months_count <= -499 AND device_os=windows <= 0.5 AND email_is_free <= 0.5 AND housing_status=BA > 0.5,1871,0.015680128726230484,37,0.01977552111170497,0.026222537207654145,34200.0
+R0222,tree,legacy,4,credit_risk_score > 251.5 AND device_os=windows > 0.5 AND income > 0.85 AND keep_alive_session > 0.5,543,0.00455067338233199,48,0.08839779005524862,0.03401842664776754,61400.0
+R0223,tree,legacy,2,device_os=windows > 0.5 AND income > 0.75,12619,0.10575496760892703,500,0.03962279102940011,0.3543586109142452,458980.0
+R0224,tree,legacy,3,device_os=windows > 0.5 AND housing_status=BE <= 0.5 AND prev_address_months_count <= -496.5,20215,0.1694141112777922,744,0.036804353203067026,0.5272856130403969,653070.0
+R0225,tree,legacy,2,current_address_months_count > 39.5 AND device_os=windows > 0.5,21769,0.18243758537750476,724,0.033258303091552206,0.513111268603827,631970.0
+R0226,tree,legacy,3,credit_risk_score > 232.5 AND date_of_birth_distinct_emails_4w > 3.5 AND keep_alive_session <= 0.5,4168,0.034930399001030815,195,0.04678502879078695,0.13819985825655565,259080.0
+R0227,tree,legacy,4,customer_age <= 55 AND device_os=windows <= 0.5 AND housing_status=BA > 0.5 AND keep_alive_session <= 0.5,5694,0.04771921590975755,179,0.03143659992975061,0.1268603827072998,158170.0
+R0228,tree,legacy,4,customer_age > 55 AND device_os=windows <= 0.5 AND housing_status=BA > 0.5 AND keep_alive_session <= 0.5,405,0.0033941486553304896,29,0.07160493827160494,0.020552799433026223,21000.0
+R0229,tree,legacy,4,current_address_months_count > 39.5 AND device_os=windows > 0.5 AND housing_status=BA <= 0.5 AND phone_home_valid <= 0.5,7185,0.060214711329752015,206,0.028670842032011135,0.14599574769666904,138990.0
+R0230,tree,legacy,4,bank_branch_count_8w <= 247.5 AND credit_risk_score > 216.5 AND keep_alive_session <= 0.5 AND prev_address_months_count > -496.5,839,0.007031335115610569,14,0.0166865315852205,0.009922041105598866,18500.0
+R0231,tree,legacy,3,customer_age > 45 AND employment_status=CB > 0.5 AND housing_status=BA > 0.5,616,0.005162458201687856,21,0.03409090909090909,0.014883061658398299,17300.0
+R0232,tree,legacy,3,customer_age > 45 AND email_is_free <= 0.5 AND housing_status=BA > 0.5,2902,0.02432054172288662,110,0.03790489317711923,0.07795889440113395,108600.0
+R0233,tree,legacy,3,customer_age > 45 AND device_os=windows > 0.5 AND housing_status=BB <= 0.5,4876,0.04086387368738634,255,0.05229696472518458,0.18072289156626506,255720.0
+R0234,tree,legacy,4,device_os=windows > 0.5 AND housing_status=BA <= 0.5 AND keep_alive_session <= 0.5 AND prev_address_months_count <= -496.5,8028,0.06727956890121771,180,0.02242152466367713,0.12756909992912827,113220.0
+R0235,tree,legacy,2,current_address_months_count > 36.5 AND device_os=windows > 0.5,22543,0.1889241805854697,735,0.03260435611941623,0.5209071580439405,638070.0
+R0236,tree,legacy,3,current_address_months_count > 27.5 AND device_os=windows > 0.5 AND housing_status=BA > 0.5,5828,0.04884221818090393,458,0.07858613589567605,0.32459248759744863,468870.0
+R0237,tree,legacy,4,date_of_birth_distinct_emails_4w <= 3.5 AND device_os=linux > 0.5 AND has_other_cards <= 0.5 AND housing_status=BA > 0.5,452,0.003788037511628102,25,0.05530973451327434,0.01771793054571226,21300.0
+R0238,tree,legacy,4,bank_branch_count_8w > 2.5 AND credit_risk_score > 239.5 AND current_address_months_count > 38.5 AND device_os=windows > 0.5,1955,0.01638410029918792,122,0.06240409207161125,0.08646350106307583,165190.0
+R0239,tree,legacy,4,credit_risk_score > 231.5 AND device_os=windows > 0.5 AND keep_alive_session <= 0.5 AND prev_address_months_count <= -496.5,1634,0.013693923216814863,158,0.0966952264381885,0.11197732104890148,219390.0
+R0240,tree,legacy,3,device_distinct_emails_8w > 1.5 AND device_os=linux <= 0.5 AND device_os=other > 0.5,599,0.005019987764303613,23,0.038397328881469114,0.01630049610205528,16900.0
+R0241,tree,legacy,4,credit_risk_score <= 231.5 AND device_os=linux > 0.5 AND email_is_free > 0.5 AND housing_status=BA > 0.5,2117,0.017741759761320114,52,0.02456306093528578,0.0368532955350815,31390.0
+R0242,tree,legacy,3,customer_age <= 35 AND housing_status=BA > 0.5 AND keep_alive_session <= 0.5,3350,0.028075056778659603,142,0.042388059701492536,0.10063784549964565,131570.0
+R0243,tree,legacy,4,device_os=windows > 0.5 AND has_other_cards > 0.5 AND housing_status=BA > 0.5 AND payment_type=AC > 0.5,334,0.0027991250639021817,18,0.05389221556886228,0.012756909992912827,20690.0
+R0244,tree,legacy,4,device_os=windows > 0.5 AND housing_status=BA > 0.5 AND phone_home_valid > 0.5 AND zip_count_4w > 609.5,2880,0.02413616821568348,127,0.044097222222222225,0.09000708717221828,127910.0
+R0245,tree,legacy,3,credit_risk_score > 216.5 AND housing_status=BA <= 0.5 AND income > 0.75,4401,0.03688308205459132,80,0.01817768688934333,0.05669737774627923,85990.0
+R0246,tree,legacy,4,credit_risk_score <= 214.5 AND device_os=windows > 0.5 AND housing_status=BA > 0.5 AND keep_alive_session <= 0.5,1888,0.015822599163614726,148,0.07838983050847458,0.10489014883061658,100310.0
+R0247,tree,legacy,4,device_os=windows > 0.5 AND housing_status=BA > 0.5 AND housing_status=BE <= 0.5 AND prev_address_months_count <= -496.5,5837,0.048917643706577946,466,0.07983553195134487,0.33026222537207656,475170.0
+R0248,tree,legacy,4,credit_risk_score > 220.5 AND current_address_months_count > 38.5 AND housing_status=BA > 0.5 AND intended_balcon_amount <= 0.00303356,4364,0.0365729993379315,308,0.07057745187901009,0.21828490432317504,410970.0
+R0249,tree,legacy,4,bank_months_count > -499 AND customer_age > 55 AND device_os=windows <= 0.5 AND housing_status=BA > 0.5,586,0.004911039782774486,26,0.04436860068259386,0.01842664776754075,16300.0
+R0250,tree,legacy,4,current_address_months_count <= 29.5 AND device_os=windows > 0.5 AND housing_status=BA > 0.5 AND keep_alive_session <= 0.5,229,0.0019191605977053878,16,0.06986899563318777,0.011339475549255847,17600.0
+R0251,tree,legacy,3,credit_risk_score > 265.5 AND device_os=windows > 0.5 AND housing_status=BA > 0.5,1082,0.009067824308808863,126,0.11645101663585952,0.0892983699503898,183600.0
+R0252,tree,legacy,4,date_of_birth_distinct_emails_4w <= 3.5 AND device_os=linux <= 0.5 AND device_os=other <= 0.5 AND housing_status=BA <= 0.5,2679,0.022451664808963906,81,0.030235162374020158,0.057406094968107724,47110.0
+R0253,tree,legacy,3,credit_risk_score > 243.5 AND customer_age <= 45 AND keep_alive_session <= 0.5,2554,0.02140408806349153,122,0.047768206734534066,0.08646350106307583,157890.0
+R0254,tree,legacy,4,customer_age <= 45 AND device_os=windows > 0.5 AND housing_status=BE <= 0.5 AND prev_address_months_count <= 9.5,14151,0.11859406820143643,457,0.03229453748851671,0.3238837703756201,377550.0
+R0255,tree,legacy,4,credit_risk_score > 195.5 AND has_other_cards > 0.5 AND housing_status=BA > 0.5 AND keep_alive_session <= 0.5,1460,0.01223569638711732,40,0.0273972602739726,0.028348688873139617,52490.0
+R0256,tree,legacy,3,has_other_cards <= 0.5 AND housing_status=BA > 0.5 AND housing_status=BE <= 0.5,13406,0.1123505107984211,699,0.052140832463076235,0.4953933380581148,651440.0
+R0257,rulefit,legacy,3,credit_risk_score <= 265.5 AND keep_alive_session <= 0.5 AND name_email_similarity <= 0.246484,15963,0.13377974070380397,398,0.0249326567687778,0.2820694542877392,237120.0
+R0258,rulefit,legacy,1,credit_risk_score > 265.5,4905,0.04110691149233593,240,0.04892966360856269,0.1700921332388377,326800.0
+R0259,rulefit,legacy,2,bank_months_count <= -499 AND credit_risk_score > 265.5,1133,0.009495235620961592,87,0.07678729037952339,0.06165839829907867,121400.0
+R0260,rulefit,legacy,3,bank_months_count > -499 AND credit_risk_score > 265.5 AND velocity_4w > 5321.35,97,0.0008129195544865616,6,0.061855670103092786,0.004252303330970942,10000.0
+R0261,rulefit,legacy,3,device_distinct_emails_8w <= 1.5 AND device_os=windows > 0.5 AND housing_status=BA > 0.5,6151,0.05154915649120455,441,0.07169565924239961,0.31254429482636426,455270.0
+R0262,rulefit,legacy,2,credit_risk_score > 301.5 AND device_distinct_emails_8w <= 1.5,1371,0.01148982174434099,86,0.06272793581327499,0.06094968107725018,117400.0
+R0263,rulefit,legacy,3,credit_risk_score > 277.5 AND date_of_birth_distinct_emails_4w > 3.5 AND device_os=windows > 0.5,1191,0.009981311230860773,100,0.08396305625524769,0.07087172218284904,147100.0
+R0264,rulefit,legacy,3,device_distinct_emails_8w <= 1.5 AND housing_status=BA > 0.5 AND name_email_similarity > 0.245222,12861,0.10778307618816155,366,0.028458129227898296,0.2593905031892275,395770.0
+R0265,rulefit,legacy,2,income > 0.85 AND proposed_credit_limit > 1700,349,0.002924834273358866,60,0.17191977077363896,0.042523033309709427,119800.0
+R0266,rulefit,legacy,2,device_os=windows > 0.5 AND proposed_credit_limit <= 1700,30103,0.25228162215163885,728,0.02418363618244029,0.515946137491141,530370.0
+R0267,rulefit,legacy,3,customer_age <= 55 AND device_os=windows <= 0.5 AND proposed_credit_limit > 1950,378,0.003167872078308457,29,0.07671957671957672,0.020552799433026223,58000.0
+R0268,rulefit,legacy,3,device_os=windows > 0.5 AND income > 0.85 AND phone_home_valid <= 0.5,3699,0.03099989105201847,266,0.07191132738577995,0.18851878100637845,256060.0
+R0269,rulefit,legacy,3,bank_branch_count_8w > 852.5 AND date_of_birth_distinct_emails_4w <= 3.5 AND velocity_6h <= 2159.05,168,0.0014079431459148696,3,0.017857142857142856,0.002126151665485471,2200.0
+R0270,rulefit,legacy,3,date_of_birth_distinct_emails_4w > 2.5 AND device_distinct_emails_8w > 1.5 AND session_length_in_minutes <= 39.8158,1556,0.013040235327640103,88,0.056555269922879174,0.06236711552090716,62000.0
+R0271,rulefit,legacy,3,current_address_months_count > 24.5 AND device_distinct_emails_8w > 1.5 AND session_length_in_minutes > 39.8158,41,0.00034360517251493845,3,0.07317073170731707,0.002126151665485471,5000.0
+R0272,rulefit,legacy,3,keep_alive_session <= 0.5 AND name_email_similarity <= 0.319732 AND proposed_credit_limit > 1700,149,0.001248711480603069,37,0.2483221476510067,0.026222537207654145,73900.0
+R0273,rulefit,legacy,3,credit_risk_score > 276.5 AND date_of_birth_distinct_emails_4w > 2.5 AND email_is_free > 0.5,1571,0.013165944537096788,90,0.05728835136855506,0.06378454996456413,120800.0
+R0274,rulefit,legacy,3,credit_risk_score <= 344.5 AND credit_risk_score > 333.5 AND email_is_free <= 0.5,64,0.0005363592936818551,3,0.046875,0.002126151665485471,4500.0
+R0275,rulefit,legacy,1,credit_risk_score > 301.5,1381,0.01157362788397878,90,0.06517016654598118,0.06378454996456413,124400.0
+R0276,rulefit,legacy,3,bank_branch_count_8w <= 3.5 AND customer_age > 55 AND device_distinct_emails_8w <= 1.5,1606,0.013459266025829052,70,0.043586550435865505,0.04961020552799433,65890.0
+R0277,rulefit,legacy,3,date_of_birth_distinct_emails_4w <= 2.5 AND email_is_free > 0.5 AND has_other_cards <= 0.5,2022,0.01694560143476111,119,0.05885262116716122,0.08433734939759036,104100.0
+R0278,rulefit,legacy,2,credit_risk_score > 302.5 AND has_other_cards > 0.5,458,0.0038383211954107757,15,0.03275109170305677,0.010630758327427357,18700.0
+R0279,rulefit,legacy,3,credit_risk_score > 302.5 AND date_of_birth_distinct_emails_4w > 4.5 AND has_other_cards > 0.5,350,0.0029332148873226454,8,0.022857142857142857,0.005669737774627924,9700.0
+R0280,rulefit,legacy,2,credit_risk_score > 258.5 AND name_email_similarity <= 0.227842,1209,0.010132162282208795,92,0.076095947063689,0.06520198440822111,123600.0
+R0281,rulefit,legacy,2,credit_risk_score > 339.5 AND name_email_similarity > 0.227842,153,0.001282233936458185,8,0.05228758169934641,0.005669737774627924,12000.0
+R0282,rulefit,legacy,3,income <= 0.85 AND proposed_credit_limit > 1950 AND session_length_in_minutes <= 4.77043,168,0.0014079431459148696,22,0.13095238095238096,0.01559177888022679,44000.0
+R0283,rulefit,legacy,3,bank_branch_count_8w <= 2.5 AND credit_risk_score <= 307.5 AND income > 0.85,9202,0.07711840969469423,306,0.03325364051293197,0.21686746987951808,266580.0
+R0284,rulefit,legacy,3,bank_branch_count_8w > 2.5 AND credit_risk_score > 301.5 AND income > 0.85,318,0.0026650352404817175,25,0.07861635220125786,0.01771793054571226,35000.0
+R0285,rulefit,legacy,3,credit_risk_score > 283.5 AND email_is_free <= 0.5 AND velocity_4w <= 6729.63,1286,0.010777469557419777,73,0.056765163297045104,0.0517363571934798,105400.0
+R0286,rulefit,legacy,3,credit_risk_score <= 353.5 AND device_distinct_emails_8w <= 0.5 AND name_email_similarity > 0.207223,344,0.0028829312035399714,5,0.014534883720930232,0.003543586109142452,3390.0
+R0287,rulefit,legacy,2,date_of_birth_distinct_emails_4w <= 2.5 AND name_email_similarity > 0.688588,1327,0.011121074729934715,36,0.027128862094951016,0.025513819985825654,40400.0
+R0288,rulefit,legacy,2,current_address_months_count <= 141.5 AND housing_status=BA > 0.5,11433,0.09581555944788515,555,0.04854368932038835,0.3933380581148122,491450.0
+R0289,rulefit,legacy,3,employment_status=CB <= 0.5 AND name_email_similarity > 0.24017 AND proposed_credit_limit > 1700,541,0.004533912154404431,65,0.12014787430683918,0.04606661941885188,129800.0
+R0290,rulefit,legacy,3,days_since_request > 26.6613 AND session_length_in_minutes <= 6.05358 AND velocity_4w > 6228.6,0,0.0,0,0.0,0.0,0.0
+R0291,rulefit,legacy,1,name_email_similarity <= 0.00777754,154,0.001290614550421964,7,0.045454545454545456,0.004961020552799433,3000.0
+R0292,rulefit,legacy,2,date_of_birth_distinct_emails_4w <= 0.5 AND keep_alive_session <= 0.5,47,0.00039388885629761236,3,0.06382978723404255,0.002126151665485471,2700.0
+R0293,rulefit,legacy,2,date_of_birth_distinct_emails_4w > 0.5 AND proposed_credit_limit > 1950,769,0.006444692138146041,107,0.13914174252275682,0.07583274273564848,214000.0
+R0294,rulefit,legacy,3,date_of_birth_distinct_emails_4w > 0.5 AND phone_home_valid <= 0.5 AND proposed_credit_limit > 1950,500,0.004190306981889493,83,0.166,0.058823529411764705,166000.0
+R0295,rulefit,legacy,3,credit_risk_score > 321.5 AND device_os=windows > 0.5 AND velocity_24h <= 4811.53,197,0.0016509809508644603,24,0.1218274111675127,0.01700921332388377,34500.0
+R0296,rulefit,legacy,3,customer_age <= 65 AND device_distinct_emails_8w <= 0.5 AND employment_status=CA > 0.5,304,0.0025477066449888118,3,0.009868421052631578,0.002126151665485471,900.0
+R0297,rulefit,legacy,2,customer_age > 65 AND employment_status=CA > 0.5,404,0.0033857680413667103,17,0.04207920792079208,0.012048192771084338,14700.0
+R0298,rulefit,legacy,3,credit_risk_score <= 339.5 AND credit_risk_score > 283.5 AND email_is_free <= 0.5,1205,0.01009863982635368,67,0.05560165975103734,0.04748405386250886,95900.0
+R0299,rulefit,legacy,3,income > 0.85 AND name_email_similarity <= 0.791338 AND session_length_in_minutes <= 52.5765,22294,0.18683740770848872,558,0.025029155826679823,0.39546420978029767,474140.0
+R0300,rulefit,legacy,3,housing_status=BC <= 0.5 AND income > 0.85 AND session_length_in_minutes > 52.5765,37,0.0003100827166598225,4,0.10810810810810811,0.002834868887313962,3900.0
+R0301,rulefit,legacy,2,credit_risk_score > 312.5 AND days_since_request <= 9.92909,866,0.007257611692632602,62,0.07159353348729793,0.04394046775336641,88200.0
+R0302,rulefit,legacy,2,credit_risk_score > 258.5 AND device_os=macintosh > 0.5,309,0.0025896097148077066,19,0.061488673139158574,0.013465627214741318,23410.0
+R0303,rulefit,legacy,2,days_since_request > 0.524173 AND foreign_request > 0.5,151,0.0012654727085306269,3,0.019867549668874173,0.002126151665485471,1900.0
+R0304,rulefit,legacy,2,housing_status=BA > 0.5 AND session_length_in_minutes <= 2.53972,5539,0.046420220745371804,192,0.03466329662393934,0.13607370659107015,166090.0
+R0305,rulefit,legacy,2,housing_status=BD > 0.5 AND income > 0.85,950,0.007961583265590037,15,0.015789473684210527,0.010630758327427357,9900.0
+R0306,rulefit,legacy,2,credit_risk_score > 302.5 AND date_of_birth_distinct_emails_4w <= 2.5,85,0.0007123521869212138,8,0.09411764705882353,0.005669737774627924,11000.0
+R0307,rulefit,legacy,2,proposed_credit_limit > 1950 AND velocity_4w <= 5406.53,757,0.006344124770580693,104,0.13738441215323646,0.073706591070163,208000.0
+R0308,rulefit,legacy,3,bank_months_count <= -499 AND credit_risk_score > 310.5 AND keep_alive_session > 0.5,103,0.0008632032382692356,8,0.07766990291262135,0.005669737774627924,10500.0
+R0309,rulefit,legacy,3,customer_age > 65 AND employment_status=CC <= 0.5 AND phone_home_valid <= 0.5,194,0.0016258391089731233,13,0.06701030927835051,0.009213323883770375,9500.0
+R0310,rulefit,legacy,2,credit_risk_score > 299.5 AND velocity_4w > 4349.52,279,0.002338191295894337,19,0.06810035842293907,0.013465627214741318,26700.0
+R0311,rulefit,legacy,2,credit_risk_score > 280.5 AND days_since_request > 0.926736,44,0.0003687470144062754,4,0.09090909090909091,0.002834868887313962,5500.0
+R0312,rulefit,legacy,2,credit_risk_score > 332.5 AND days_since_request > 0.0194582,89,0.0007458746427763298,5,0.056179775280898875,0.003543586109142452,7500.0
+R0313,rulefit,legacy,3,bank_months_count > 17 AND name_email_similarity <= 0.229729 AND payment_type=AC > 0.5,206,0.0017264064765384712,16,0.07766990291262135,0.011339475549255847,12400.0
+R0314,rulefit,legacy,3,bank_branch_count_8w > 3.5 AND credit_risk_score <= 299.5 AND proposed_credit_limit > 1950,353,0.0029583567292139823,31,0.08781869688385269,0.021970233876683204,62000.0
+R0315,rulefit,legacy,3,days_since_request <= 72.1074 AND device_os=windows > 0.5 AND name_email_similarity <= 0.0270239,207,0.0017347870905022502,15,0.07246376811594203,0.010630758327427357,9600.0
+R0316,rulefit,legacy,3,bank_branch_count_8w <= 2034.5 AND credit_risk_score > 307.5 AND current_address_months_count <= 19.5,83,0.0006955909589936559,4,0.04819277108433735,0.002834868887313962,6000.0
+R0317,rulefit,legacy,3,credit_risk_score > 46.5 AND current_address_months_count <= 182.5 AND device_os=windows > 0.5,24157,0.20245049152300898,680,0.028149190710767064,0.4819277108433735,577780.0
+R0318,rulefit,legacy,3,credit_risk_score > 46.5 AND current_address_months_count > 182.5 AND device_os=windows > 0.5,5444,0.045624062418812804,117,0.021491550330639236,0.08291991495393337,108890.0
+R0319,rulefit,legacy,2,prev_address_months_count <= -496 AND session_length_in_minutes > 55.4017,205,0.0017180258625746922,7,0.03414634146341464,0.004961020552799433,3800.0
+R0320,rulefit,legacy,3,bank_branch_count_8w <= 0.5 AND device_os=macintosh > 0.5 AND session_length_in_minutes <= 47.1443,811,0.006796677924624758,19,0.02342786683107275,0.013465627214741318,25100.0
+R0321,rulefit,legacy,3,has_other_cards <= 0.5 AND payment_type=AD <= 0.5 AND proposed_credit_limit > 1250,7578,0.06350829261751716,328,0.043283188176299815,0.23245924875974486,539700.0
+R0322,rulefit,legacy,3,name_email_similarity > 0.00413638 AND velocity_24h <= 3356.64 AND velocity_6h <= 1331.83,4181,0.03503934698255994,62,0.014828988280315715,0.04394046775336641,60600.0
+R0323,rulefit,legacy,3,bank_branch_count_8w > 1470.5 AND bank_months_count <= 30.5 AND bank_months_count > 28.5,495,0.004148403912070598,13,0.026262626262626262,0.009213323883770375,10400.0
+R0324,rulefit,legacy,2,credit_risk_score <= 301.5 AND proposed_credit_limit > 1700,723,0.0060591838958122075,96,0.13278008298755187,0.06803685329553508,191600.0
+R0325,rulefit,legacy,2,name_email_similarity <= 0.0593336 AND session_length_in_minutes <= 1.09328,164,0.0013744206900597538,5,0.03048780487804878,0.003543586109142452,1000.0
+R0326,rulefit,legacy,3,credit_risk_score > 316.5 AND device_os=windows <= 0.5 AND income > 0.85,124,0.0010391961315085944,9,0.07258064516129033,0.0063784549964564135,14000.0
+R0327,rulefit,legacy,2,credit_risk_score > 316.5 AND device_os=windows > 0.5,343,0.002874550589576192,39,0.11370262390670553,0.027639971651311126,55000.0
+R0328,rulefit,legacy,3,credit_risk_score > 316.5 AND date_of_birth_distinct_emails_4w <= 3.5 AND device_os=windows > 0.5,46,0.0003855082423338334,10,0.21739130434782608,0.007087172218284904,12500.0
+R0329,rulefit,legacy,3,days_since_request > 1.78598 AND intended_balcon_amount <= -1.4797 AND name_email_similarity <= 0.29741,146,0.001223569638711732,5,0.03424657534246575,0.003543586109142452,2300.0
+R0330,rulefit,legacy,3,credit_risk_score > 221.5 AND name_email_similarity <= 0.287013 AND velocity_6h <= 1004.51,275,0.002304668840039221,15,0.05454545454545454,0.010630758327427357,20200.0
+R0331,rulefit,legacy,3,customer_age <= 65 AND employment_status=CC > 0.5 AND proposed_credit_limit > 1250,302,0.0025309454170612537,18,0.059602649006622516,0.012756909992912827,29000.0
+R0332,rulefit,legacy,3,device_os=linux <= 0.5 AND employment_status=CC > 0.5 AND zip_count_4w > 1839.5,360,0.003017021026960435,11,0.030555555555555555,0.007795889440113395,4600.0
+R0333,rulefit,legacy,3,credit_risk_score > 334.5 AND employment_status=CC <= 0.5 AND name_email_similarity <= 0.329839,81,0.0006788297310660979,14,0.1728395061728395,0.009922041105598866,18500.0
+R0334,rulefit,legacy,2,credit_risk_score > 324.5 AND current_address_months_count > 239.5,52,0.0004357919261165073,3,0.057692307692307696,0.002126151665485471,4500.0
+R0335,rulefit,legacy,3,date_of_birth_distinct_emails_4w <= 3.5 AND session_length_in_minutes <= 3.16306 AND velocity_24h > 5553.48,341,0.0028577893616486346,7,0.020527859237536656,0.004961020552799433,6900.0
+R0336,rulefit,legacy,2,device_distinct_emails_8w > 1.5 AND intended_balcon_amount <= -1.09796,700,0.005866429774645291,50,0.07142857142857142,0.03543586109142452,29400.0
+R0337,rulefit,legacy,2,intended_balcon_amount > -1.09796 AND name_email_similarity <= 0.00780147,102,0.0008548226243054566,1,0.00980392156862745,0.0007087172218284905,200.0
+R0338,rulefit,legacy,2,current_address_months_count > 39.5 AND session_length_in_minutes > 54.7631,209,0.0017515483184298083,6,0.028708133971291867,0.004252303330970942,3600.0
+R0339,rulefit,legacy,2,velocity_4w <= 4212.94 AND zip_count_4w > 2630.5,4000,0.03352245585511594,68,0.017,0.04819277108433735,53600.0
+R0340,rulefit,legacy,3,customer_age > 45 AND velocity_4w <= 4212.94 AND zip_count_4w > 2630.5,609,0.005103793903941402,20,0.03284072249589491,0.014174344436569808,17100.0
+R0341,rulefit,legacy,2,credit_risk_score > 332.5 AND zip_count_4w <= 1303.5,218,0.0018269738441038191,16,0.07339449541284404,0.011339475549255847,21200.0
+R0342,rulefit,legacy,3,keep_alive_session <= 0.5 AND velocity_4w <= 6564.96 AND velocity_4w > 6556.53,1,8.380613963778986e-06,0,0.0,0.0,0.0
+R0343,rulefit,legacy,3,credit_risk_score > 284.5 AND name_email_similarity > 0.859345 AND payment_type=AC <= 0.5,341,0.0028577893616486346,13,0.03812316715542522,0.009213323883770375,17200.0
+R0344,rulefit,legacy,2,credit_risk_score <= 271 AND proposed_credit_limit > 1950,582,0.0048775173269193705,70,0.12027491408934708,0.04961020552799433,140000.0
+R0345,rulefit,legacy,2,credit_risk_score > 271 AND proposed_credit_limit > 1950,188,0.0015755554251904494,38,0.20212765957446807,0.026931254429482635,76000.0
+R0346,rulefit,legacy,2,credit_risk_score > 308.5 AND days_since_request > 2.53683e-05,1031,0.008640412996656134,71,0.06886517943743937,0.050318922749822824,99200.0
+R0347,rulefit,legacy,2,credit_risk_score > 325.5 AND days_since_request > 2.53683e-05,449,0.003762895669736765,36,0.0801781737193764,0.025513819985825654,49700.0
+R0348,rulefit,legacy,3,credit_risk_score <= 322.5 AND date_of_birth_distinct_emails_4w <= 4.5 AND name_email_similarity > 0.0682551,17871,0.14976995214669428,337,0.01885736668345364,0.23883770375620128,271930.0
+R0349,rulefit,legacy,3,bank_months_count <= 3.5 AND credit_risk_score > 322.5 AND device_os=windows <= 0.5,149,0.001248711480603069,7,0.04697986577181208,0.004961020552799433,10000.0
+R0350,rulefit,legacy,2,credit_risk_score > 322.5 AND device_os=windows > 0.5,245,0.0020532504211258516,28,0.11428571428571428,0.019844082211197732,39500.0
+R0351,rulefit,legacy,3,device_distinct_emails_8w > 1.5 AND housing_status=BA > 0.5 AND velocity_4w <= 5553.22,310,0.002597990328771486,68,0.21935483870967742,0.04819277108433735,56800.0
+R0352,rulefit,legacy,3,credit_risk_score > 153 AND name_email_similarity <= 0.00562499 AND phone_mobile_valid > 0.5,34,0.00028494087476848553,2,0.058823529411764705,0.001417434443656981,700.0
+R0353,rulefit,legacy,3,credit_risk_score > 301.5 AND session_length_in_minutes <= 19.8422 AND velocity_4w > 6679.26,1,8.380613963778986e-06,0,0.0,0.0,0.0
+R0354,rulefit,legacy,3,bank_months_count > 30.5 AND housing_status=BA > 0.5 AND velocity_6h <= 3838.14,321,0.0026901770823730548,10,0.03115264797507788,0.007087172218284904,11400.0
+R0355,rulefit,legacy,2,bank_branch_count_8w <= 157.5 AND employment_status=CC > 0.5,2929,0.02454681829990865,77,0.02628883578012974,0.05457122608079376,54100.0
+R0356,rulefit,legacy,2,bank_branch_count_8w <= 26.5 AND employment_status=CC > 0.5,2546,0.0213370431517813,68,0.02670856245090338,0.04819277108433735,45800.0
+R0357,rulefit,legacy,3,bank_branch_count_8w > 157.5 AND current_address_months_count > 328 AND employment_status=CC > 0.5,49,0.00041065008422517033,2,0.04081632653061224,0.001417434443656981,1700.0
+R0358,skope,legacy,3,date_of_birth_distinct_emails_4w <= 3.5 AND device_os=windows <= 0.5 AND housing_status=BA > 0.5,1609,0.013484407867720389,65,0.040397762585456805,0.04606661941885188,54010.0
+R0359,skope,legacy,3,days_since_request <= 0.00711769 AND housing_status=BA > 0.5 AND keep_alive_session > 0.5,2736,0.022929359804899307,90,0.03289473684210526,0.06378454996456413,79690.0
+R0360,skope,legacy,3,device_distinct_emails_8w > 1.5 AND housing_status=BA <= 0.5 AND intended_balcon_amount <= 19.3611,1318,0.011045649204260705,44,0.03338391502276176,0.03118355776045358,23800.0
+R0361,skope,legacy,3,device_os=windows > 0.5 AND housing_status=BA > 0.5 AND income <= 0.75,2759,0.023122113926066223,162,0.05871692642261689,0.11481218993621545,153380.0
+R0362,skope,legacy,3,current_address_months_count > 39.5 AND device_os=windows > 0.5 AND income > 0.75,8836,0.07405110498395112,438,0.049569941149841555,0.3104181431608788,411880.0
+R0363,skope,legacy,3,device_os=windows > 0.5 AND housing_status=BA <= 0.5 AND payment_type=AC > 0.5,4770,0.039975528607225766,116,0.02431865828092243,0.08221119773210489,72400.0
+R0364,skope,legacy,3,current_address_months_count <= 38.5 AND housing_status=BA > 0.5 AND phone_home_valid <= 0.5,1329,0.011137835957862273,37,0.02784048156508653,0.026222537207654145,30790.0
+R0365,skope,legacy,3,email_is_free > 0.5 AND housing_status=BA > 0.5 AND phone_home_valid > 0.5,4347,0.03643052890054725,136,0.03128594432942259,0.0963855421686747,117290.0
+R0366,skope,legacy,3,device_os=windows > 0.5 AND housing_status=BA > 0.5 AND intended_balcon_amount <= 48.3869,5907,0.04950428668404247,466,0.07888945319112917,0.33026222537207656,477770.0
+R0367,skope,legacy,2,housing_status=BA > 0.5 AND intended_balcon_amount <= -0.325757,15095,0.1265053677832438,702,0.046505465385889365,0.49751948972360027,644640.0
+R0368,skope,legacy,2,current_address_months_count > 38.5 AND housing_status=BA > 0.5,16963,0.14216035466758295,742,0.043742262571479104,0.52586817859674,699850.0
+R0369,skope,legacy,3,device_distinct_emails_8w > 1.5 AND device_os=windows > 0.5 AND prev_address_months_count > -496,85,0.0007123521869212138,4,0.047058823529411764,0.002834868887313962,2100.0
+R0370,skope,legacy,3,date_of_birth_distinct_emails_4w <= 4.5 AND housing_status=BA > 0.5 AND phone_home_valid > 0.5,2585,0.02166388709636868,85,0.03288201160541586,0.060240963855421686,80800.0
+R0371,skope,legacy,3,device_os=windows > 0.5 AND housing_status=BA <= 0.5 AND name_email_similarity <= 0.200633,5177,0.04338643849048381,120,0.023179447556499904,0.08504606661941885,68700.0
+R0372,skope,legacy,3,bank_branch_count_8w <= 305.5 AND housing_status=BA > 0.5 AND keep_alive_session <= 0.5,8044,0.06741365872463817,473,0.058801591248135256,0.33522324592487596,457660.0
+R0373,skope,legacy,3,device_os=windows > 0.5 AND housing_status=BA > 0.5 AND prev_address_months_count <= -496,5837,0.048917643706577946,466,0.07983553195134487,0.33026222537207656,475170.0
+R0374,skope,legacy,3,bank_branch_count_8w <= 2.5 AND current_address_months_count > 23.5 AND device_os=windows > 0.5,7925,0.06641636566294846,381,0.04807570977917981,0.27002126151665484,326980.0
+R0375,skope,legacy,3,current_address_months_count <= 184.5 AND device_distinct_emails_8w > 1.5 AND housing_status=BA <= 0.5,1333,0.01117135841371739,46,0.0345086271567892,0.03260099220411056,22900.0
+R0376,skope,legacy,3,bank_branch_count_8w <= 4.5 AND device_os=windows <= 0.5 AND housing_status=BA > 0.5,5437,0.04556539812106635,173,0.031819017840720984,0.12260807937632884,151680.0
+R0377,skope,legacy,3,date_of_birth_distinct_emails_4w <= 2.5 AND device_os=windows <= 0.5 AND housing_status=BA > 0.5,822,0.006888864678226327,43,0.052311435523114354,0.03047484053862509,37900.0
+R0378,skope,legacy,3,housing_status=BA > 0.5 AND keep_alive_session <= 0.5 AND name_email_similarity <= 0.348159,4294,0.035986356360466966,324,0.07545412203074056,0.2296243798724309,270690.0
+R0379,uni,legacy,1,credit_risk_score > 216,16511,0.13837231715595485,504,0.030525104475804008,0.3571934798015592,641160.0
+R0380,bi,legacy,3,date_of_birth_distinct_emails_4w <= 11 AND date_of_birth_distinct_emails_4w > -998 AND housing_status=BA > 0,16956,0.1421016903698365,710,0.04187308327435716,0.5031892274982283,677830.0
+R0381,bi,legacy,2,housing_status=BA > 0 AND proposed_credit_limit > 1000,4981,0.04174383815358313,328,0.06585023087733387,0.23245924875974486,539300.0
+R0382,bi,legacy,3,housing_status=BA > 0 AND name_email_similarity <= 0.24123 AND name_email_similarity > -998,6176,0.05175867184029902,393,0.06363341968911918,0.27852586817859676,316080.0
+R0383,bi,legacy,3,bank_branch_count_8w <= 11 AND bank_branch_count_8w > -998 AND device_os=windows > 0,15867,0.13297520176328118,532,0.033528707380097056,0.3770375620127569,452470.0
+R0384,bi,legacy,3,date_of_birth_distinct_emails_4w <= 3 AND date_of_birth_distinct_emails_4w > -998 AND device_os=windows > 0,3210,0.026901770823730548,176,0.05482866043613707,0.12473423104181432,154710.0
+R0385,bi,legacy,2,credit_risk_score > 216 AND prev_address_months_count <= -998,14166,0.11871977741089312,482,0.03402513059438091,0.3416017009213324,609760.0
+R0386,bi,legacy,3,customer_age > 30 AND date_of_birth_distinct_emails_4w <= 3 AND date_of_birth_distinct_emails_4w > -998,7953,0.06665102285393427,242,0.030428769017980636,0.17150956768249467,206620.0
+R0387,bi,legacy,2,credit_risk_score > 216 AND current_address_months_count > 56,10860,0.0910134676466398,415,0.03821362799263352,0.29411764705882354,526880.0
+R0388,bi,legacy,2,credit_risk_score > 246 AND current_address_months_count > 56,5699,0.047761118979576446,273,0.04790314090191262,0.19347980155917788,359610.0
+R0389,bi,legacy,3,credit_risk_score > 163 AND date_of_birth_distinct_emails_4w <= 11 AND date_of_birth_distinct_emails_4w > -998,33655,0.28204956295098177,726,0.021571831822908928,0.5145287030474841,804830.0
+R0390,bi,legacy,4,bank_branch_count_8w <= 2 AND bank_branch_count_8w > -998 AND date_of_birth_distinct_emails_4w <= 11 AND date_of_birth_distinct_emails_4w > -998,33235,0.2785297050861946,623,0.018745298630961336,0.44153082919914954,516670.0
+R0391,bi,legacy,3,credit_risk_score > 246 AND date_of_birth_distinct_emails_4w <= 11 AND date_of_birth_distinct_emails_4w > -998,7037,0.05897438046311273,296,0.042063379280943586,0.20978029766123316,390800.0
+R0392,bi,legacy,3,customer_age > 40 AND name_email_similarity <= 0.517497 AND name_email_similarity > -998,11844,0.09925999178699832,322,0.027186761229314422,0.22820694542877393,261430.0
+R0393,bi,legacy,2,credit_risk_score > 163 AND email_is_free > 0,20438,0.17128298819171492,544,0.026617085820530385,0.3855421686746988,598340.0
+R0394,bi,legacy,2,credit_risk_score > 163 AND income > 0.8,11985,0.10044165835589115,401,0.03345848977889028,0.2841956059532247,457740.0
+R0395,bi,legacy,3,credit_risk_score > 216 AND name_email_similarity <= 0.517497 AND name_email_similarity > -998,8137,0.06819305582326961,314,0.03858916062430871,0.222537207654146,391590.0
+R0396,bi,legacy,3,name_email_similarity <= 0.24123 AND name_email_similarity > -998 AND proposed_credit_limit > 1000,3052,0.025577633817453465,171,0.05602883355176933,0.12119064493267187,278800.0
+R0397,bi,legacy,2,credit_risk_score > 216 AND income > 0.8,5159,0.04323558743913579,263,0.05097887187439426,0.18639262934089298,338570.0
+R0398,bi,legacy,3,bank_branch_count_8w <= 11 AND bank_branch_count_8w > -998 AND credit_risk_score > 216,9455,0.07923870502753032,336,0.035536753040719196,0.23812898653437278,428170.0
+R0399,bi,legacy,3,credit_risk_score > 216 AND date_of_birth_distinct_emails_4w <= 3 AND date_of_birth_distinct_emails_4w > -998,1749,0.014657693822649448,113,0.06460834762721555,0.08008504606661943,145500.0
